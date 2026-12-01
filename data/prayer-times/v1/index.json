@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "builtAt": "2026-11-01T10:24:11.067Z",
+  "builtAt": "2026-12-01T20:56:43.192Z",
   "timezone": "Europe/Stockholm",
-  "minCoverageDays": 120,
+  "minCoverageDays": 121,
   "serverStatus": "ok",
   "deadCities": [],
   "cities": [
