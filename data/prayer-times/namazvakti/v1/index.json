@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "builtAt": "2026-12-13T14:55:52.350Z",
+  "builtAt": "2026-12-14T16:46:58.054Z",
   "source": "https://www.namazvakti.com",
   "tileDeg": 5,
   "serverStatus": "ok",
-  "cities": 121777,
-  "located": 121777,
+  "cities": 121779,
+  "located": 121779,
   "tiles": 753,
   "countries": 235,
-  "listStartedAt": "2026-11-14T07:58:39.643Z",
-  "listCompletedAt": "2026-11-14T08:26:52.583Z",
+  "listStartedAt": "2026-12-14T16:18:39.692Z",
+  "listCompletedAt": "2026-12-14T16:46:56.166Z",
   "complete": true
 }
