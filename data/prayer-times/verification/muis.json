@@ -3,77 +3,77 @@
  "name": "Singapore — MUIS",
  "method": 11,
  "toleranceMin": 1,
- "builtAt": "2026-12-16T02:38:52.940Z",
- "tableBuiltAt": "2026-12-14T17:24:22.544Z",
+ "builtAt": "2026-12-22T14:36:57.849Z",
+ "tableBuiltAt": "2026-12-21T08:52:43.479Z",
  "places": 1,
  "placesMissing": 0,
- "days": 25,
- "from": "2026-12-07",
+ "days": 18,
+ "from": "2026-12-14",
  "to": "2026-12-31",
- "times": 150,
- "within": 150,
+ "times": 108,
+ "within": 108,
  "outsideShare": 0,
  "maxAbs": 0,
  "perPrayer": {
   "Fajr": {
-   "times": 25,
-   "within": 25,
+   "times": 18,
+   "within": 18,
    "histogram": {
-    "0": 12,
-    "-1": 13
+    "0": 8,
+    "-1": 10
    },
    "maxAbs": 1,
-   "meanDiff": -0.52
+   "meanDiff": -0.56
   },
   "Sunrise": {
-   "times": 25,
-   "within": 25,
+   "times": 18,
+   "within": 18,
    "histogram": {
-    "0": 14,
-    "-1": 11
+    "0": 9,
+    "-1": 9
    },
    "maxAbs": 1,
-   "meanDiff": -0.44
+   "meanDiff": -0.5
   },
   "Dhuhr": {
-   "times": 25,
-   "within": 25,
+   "times": 18,
+   "within": 18,
    "histogram": {
-    "0": 13,
-    "-1": 12
+    "0": 9,
+    "-1": 9
    },
    "maxAbs": 1,
-   "meanDiff": -0.48
+   "meanDiff": -0.5
   },
   "Asr": {
-   "times": 25,
-   "within": 25,
+   "times": 18,
+   "within": 18,
    "histogram": {
-    "0": 12,
-    "-1": 13
+    "0": 9,
+    "-1": 9
    },
    "maxAbs": 1,
-   "meanDiff": -0.52
+   "meanDiff": -0.5
   },
   "Maghrib": {
-   "times": 25,
-   "within": 25,
+   "times": 18,
+   "within": 18,
    "histogram": {
-    "0": 13,
-    "-1": 12
+    "0": 9,
+    "-1": 9
    },
    "maxAbs": 1,
-   "meanDiff": -0.48
+   "meanDiff": -0.5
   },
   "Isha": {
-   "times": 25,
-   "within": 25,
+   "times": 18,
+   "within": 18,
    "histogram": {
-    "0": 13,
-    "-1": 12
+    "0": 9,
+    "-1": 9
    },
    "maxAbs": 1,
-   "meanDiff": -0.48
+   "meanDiff": -0.5
   }
  },
  "misplaced": [],
