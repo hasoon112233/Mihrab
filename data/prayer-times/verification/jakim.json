@@ -3,79 +3,78 @@
  "name": "Malaysia — JAKIM e-Solat",
  "method": 17,
  "toleranceMin": 0,
- "builtAt": "2026-12-22T14:36:58.557Z",
- "tableBuiltAt": "2026-12-21T08:54:05.919Z",
+ "builtAt": "2026-12-29T15:26:17.784Z",
+ "tableBuiltAt": "2026-12-28T09:49:35.502Z",
  "places": 59,
  "placesMissing": 0,
- "days": 1062,
- "from": "2026-12-14",
+ "days": 649,
+ "from": "2026-12-21",
  "to": "2026-12-31",
- "times": 6264,
- "within": 5834,
- "outsideShare": 0.0686,
+ "times": 3828,
+ "within": 3585,
+ "outsideShare": 0.0635,
  "maxAbs": 1,
  "perPrayer": {
   "Fajr": {
-   "times": 1044,
-   "within": 1013,
+   "times": 638,
+   "within": 622,
    "histogram": {
-    "0": 1013,
-    "+1": 30,
-    "-1": 1
+    "0": 622,
+    "+1": 16
    },
    "maxAbs": 1,
    "meanDiff": 0.03
   },
   "Sunrise": {
-   "times": 1044,
-   "within": 958,
+   "times": 638,
+   "within": 589,
    "histogram": {
-    "0": 958,
-    "-1": 84,
-    "+1": 2
+    "0": 589,
+    "-1": 48,
+    "+1": 1
+   },
+   "maxAbs": 1,
+   "meanDiff": -0.07
+  },
+  "Dhuhr": {
+   "times": 638,
+   "within": 619,
+   "histogram": {
+    "0": 619,
+    "-1": 19
+   },
+   "maxAbs": 1,
+   "meanDiff": -0.03
+  },
+  "Asr": {
+   "times": 638,
+   "within": 552,
+   "histogram": {
+    "0": 552,
+    "-1": 68,
+    "+1": 18
    },
    "maxAbs": 1,
    "meanDiff": -0.08
   },
-  "Dhuhr": {
-   "times": 1044,
-   "within": 996,
-   "histogram": {
-    "0": 996,
-    "-1": 48
-   },
-   "maxAbs": 1,
-   "meanDiff": -0.05
-  },
-  "Asr": {
-   "times": 1044,
-   "within": 891,
-   "histogram": {
-    "0": 891,
-    "-1": 125,
-    "+1": 28
-   },
-   "maxAbs": 1,
-   "meanDiff": -0.09
-  },
   "Maghrib": {
-   "times": 1044,
-   "within": 995,
+   "times": 638,
+   "within": 606,
    "histogram": {
-    "0": 995,
-    "-1": 4,
-    "+1": 45
+    "0": 606,
+    "+1": 31,
+    "-1": 1
    },
    "maxAbs": 1,
-   "meanDiff": 0.04
+   "meanDiff": 0.05
   },
   "Isha": {
-   "times": 1044,
-   "within": 981,
+   "times": 638,
+   "within": 597,
    "histogram": {
-    "0": 981,
+    "0": 597,
     "-1": 2,
-    "+1": 61
+    "+1": 39
    },
    "maxAbs": 1,
    "meanDiff": 0.06
@@ -84,13 +83,13 @@
  "misplaced": [
   {
    "place": "Gunung Kinabalu (SBH06)",
-   "days": 18,
+   "days": 11,
    "median": {
     "Fajr": 0,
     "Sunrise": 0,
     "Dhuhr": 0,
     "Asr": 0,
-    "Maghrib": 8.5,
+    "Maghrib": 9,
     "Isha": 0
    },
    "maxAbs": 9,
@@ -109,484 +108,484 @@
  ],
  "worst": [
   {
-   "place": "Alor Setar (KDH01)",
-   "date": "2026-12-14",
-   "prayer": "Sunrise",
-   "theirs": "07:19",
-   "ours": "07:18",
-   "diff": -1
-  },
-  {
-   "place": "Alor Setar (KDH01)",
-   "date": "2026-12-14",
-   "prayer": "Dhuhr",
-   "theirs": "13:16",
-   "ours": "13:15",
-   "diff": -1
-  },
-  {
-   "place": "Alor Setar (KDH01)",
-   "date": "2026-12-14",
-   "prayer": "Asr",
-   "theirs": "16:37",
-   "ours": "16:36",
-   "diff": -1
-  },
-  {
-   "place": "Sungai Petani (KDH02)",
-   "date": "2026-12-14",
-   "prayer": "Dhuhr",
-   "theirs": "13:15",
-   "ours": "13:14",
-   "diff": -1
-  },
-  {
-   "place": "Sungai Petani (KDH02)",
-   "date": "2026-12-14",
-   "prayer": "Asr",
-   "theirs": "16:37",
-   "ours": "16:36",
-   "diff": -1
-  },
-  {
-   "place": "Sungai Petani (KDH02)",
-   "date": "2026-12-14",
-   "prayer": "Maghrib",
-   "theirs": "19:09",
-   "ours": "19:08",
-   "diff": -1
-  },
-  {
-   "place": "Kuala Nerang (KDH03)",
-   "date": "2026-12-14",
-   "prayer": "Sunrise",
-   "theirs": "07:17",
-   "ours": "07:16",
-   "diff": -1
-  },
-  {
-   "place": "Kuala Nerang (KDH03)",
-   "date": "2026-12-14",
-   "prayer": "Dhuhr",
-   "theirs": "13:15",
-   "ours": "13:14",
-   "diff": -1
-  },
-  {
-   "place": "Kuala Nerang (KDH03)",
-   "date": "2026-12-14",
-   "prayer": "Asr",
-   "theirs": "16:36",
-   "ours": "16:35",
-   "diff": -1
-  },
-  {
-   "place": "Baling (KDH04)",
-   "date": "2026-12-14",
-   "prayer": "Sunrise",
-   "theirs": "07:17",
-   "ours": "07:16",
-   "diff": -1
-  },
-  {
-   "place": "Baling (KDH04)",
-   "date": "2026-12-14",
-   "prayer": "Dhuhr",
-   "theirs": "13:14",
-   "ours": "13:13",
-   "diff": -1
-  },
-  {
-   "place": "Baling (KDH04)",
-   "date": "2026-12-14",
-   "prayer": "Asr",
-   "theirs": "16:36",
-   "ours": "16:35",
-   "diff": -1
-  },
-  {
    "place": "Kulim (KDH05)",
-   "date": "2026-12-14",
-   "prayer": "Fajr",
-   "theirs": "06:04",
-   "ours": "06:05",
-   "diff": 1
-  },
-  {
-   "place": "Kulim (KDH05)",
-   "date": "2026-12-14",
-   "prayer": "Sunrise",
-   "theirs": "07:17",
-   "ours": "07:16",
-   "diff": -1
-  },
-  {
-   "place": "Kulim (KDH05)",
-   "date": "2026-12-14",
-   "prayer": "Dhuhr",
-   "theirs": "13:15",
-   "ours": "13:14",
-   "diff": -1
-  },
-  {
-   "place": "Kulim (KDH05)",
-   "date": "2026-12-14",
-   "prayer": "Asr",
-   "theirs": "16:37",
-   "ours": "16:36",
-   "diff": -1
-  },
-  {
-   "place": "Langkawi (KDH06)",
-   "date": "2026-12-14",
-   "prayer": "Sunrise",
-   "theirs": "07:22",
-   "ours": "07:21",
-   "diff": -1
-  },
-  {
-   "place": "Langkawi (KDH06)",
-   "date": "2026-12-14",
-   "prayer": "Dhuhr",
-   "theirs": "13:18",
-   "ours": "13:17",
-   "diff": -1
-  },
-  {
-   "place": "Gunung Jerai (KDH07)",
-   "date": "2026-12-14",
-   "prayer": "Sunrise",
-   "theirs": "07:15",
-   "ours": "07:14",
-   "diff": -1
-  },
-  {
-   "place": "Gunung Jerai (KDH07)",
-   "date": "2026-12-14",
-   "prayer": "Dhuhr",
-   "theirs": "13:15",
-   "ours": "13:14",
-   "diff": -1
-  },
-  {
-   "place": "Melaka (MLK01)",
-   "date": "2026-12-14",
-   "prayer": "Sunrise",
-   "theirs": "07:07",
-   "ours": "07:06",
-   "diff": -1
-  },
-  {
-   "place": "Melaka (MLK01)",
-   "date": "2026-12-14",
-   "prayer": "Isha",
-   "theirs": "20:21",
-   "ours": "20:22",
-   "diff": 1
-  },
-  {
-   "place": "Kangar (PLS01)",
-   "date": "2026-12-14",
-   "prayer": "Fajr",
-   "theirs": "06:06",
-   "ours": "06:07",
-   "diff": 1
-  },
-  {
-   "place": "Tapah (PRK01)",
-   "date": "2026-12-14",
-   "prayer": "Asr",
-   "theirs": "16:35",
-   "ours": "16:34",
-   "diff": -1
-  },
-  {
-   "place": "Ipoh (PRK02)",
-   "date": "2026-12-14",
-   "prayer": "Asr",
-   "theirs": "16:36",
-   "ours": "16:35",
-   "diff": -1
-  },
-  {
-   "place": "Gerik (PRK03)",
-   "date": "2026-12-14",
-   "prayer": "Asr",
-   "theirs": "16:35",
-   "ours": "16:34",
-   "diff": -1
-  },
-  {
-   "place": "Temengor (PRK04)",
-   "date": "2026-12-14",
-   "prayer": "Sunrise",
-   "theirs": "07:12",
-   "ours": "07:13",
-   "diff": 1
-  },
-  {
-   "place": "Teluk Intan (PRK05)",
-   "date": "2026-12-14",
-   "prayer": "Asr",
-   "theirs": "16:37",
-   "ours": "16:36",
-   "diff": -1
-  },
-  {
-   "place": "Kudat (SBH05)",
-   "date": "2026-12-14",
-   "prayer": "Maghrib",
-   "theirs": "17:59",
-   "ours": "18:00",
-   "diff": 1
-  },
-  {
-   "place": "Beaufort (SBH09)",
-   "date": "2026-12-14",
-   "prayer": "Isha",
-   "theirs": "19:22",
-   "ours": "19:23",
-   "diff": 1
-  },
-  {
-   "place": "Kuching (SWK08)",
-   "date": "2026-12-14",
-   "prayer": "Maghrib",
-   "theirs": "18:36",
-   "ours": "18:37",
-   "diff": 1
-  },
-  {
-   "place": "Jerteh (TRG02)",
-   "date": "2026-12-14",
-   "prayer": "Isha",
-   "theirs": "20:14",
-   "ours": "20:15",
-   "diff": 1
-  },
-  {
-   "place": "Dungun (TRG04)",
-   "date": "2026-12-14",
-   "prayer": "Maghrib",
-   "theirs": "18:59",
-   "ours": "19:00",
-   "diff": 1
-  },
-  {
-   "place": "Labuan (WLY02)",
-   "date": "2026-12-14",
-   "prayer": "Dhuhr",
-   "theirs": "12:16",
-   "ours": "12:15",
-   "diff": -1
-  },
-  {
-   "place": "Kulim (KDH05)",
-   "date": "2026-12-15",
-   "prayer": "Fajr",
-   "theirs": "06:04",
-   "ours": "06:05",
-   "diff": 1
-  },
-  {
-   "place": "Kota Bharu (KTN01)",
-   "date": "2026-12-15",
-   "prayer": "Isha",
-   "theirs": "20:11",
-   "ours": "20:12",
-   "diff": 1
-  },
-  {
-   "place": "Tampin (NGS01)",
-   "date": "2026-12-15",
-   "prayer": "Asr",
-   "theirs": "16:32",
-   "ours": "16:31",
-   "diff": -1
-  },
-  {
-   "place": "Seremban (NGS03)",
-   "date": "2026-12-15",
-   "prayer": "Asr",
-   "theirs": "16:34",
-   "ours": "16:33",
-   "diff": -1
-  },
-  {
-   "place": "Kangar (PLS01)",
-   "date": "2026-12-15",
+   "date": "2026-12-21",
    "prayer": "Fajr",
    "theirs": "06:07",
    "ours": "06:08",
    "diff": 1
   },
   {
-   "place": "Kangar (PLS01)",
-   "date": "2026-12-15",
-   "prayer": "Sunrise",
-   "theirs": "07:22",
-   "ours": "07:21",
+   "place": "Kota Bharu (KTN01)",
+   "date": "2026-12-21",
+   "prayer": "Isha",
+   "theirs": "20:14",
+   "ours": "20:15",
+   "diff": 1
+  },
+  {
+   "place": "Gua Musang (KTN02)",
+   "date": "2026-12-21",
+   "prayer": "Maghrib",
+   "theirs": "19:07",
+   "ours": "19:08",
+   "diff": 1
+  },
+  {
+   "place": "Tampin (NGS01)",
+   "date": "2026-12-21",
+   "prayer": "Asr",
+   "theirs": "16:35",
+   "ours": "16:34",
    "diff": -1
   },
   {
-   "place": "George Town (PNG01)",
-   "date": "2026-12-15",
+   "place": "Seremban (NGS03)",
+   "date": "2026-12-21",
    "prayer": "Asr",
-   "theirs": "16:38",
-   "ours": "16:37",
+   "theirs": "16:37",
+   "ours": "16:36",
+   "diff": -1
+  },
+  {
+   "place": "Kangar (PLS01)",
+   "date": "2026-12-21",
+   "prayer": "Sunrise",
+   "theirs": "07:25",
+   "ours": "07:24",
+   "diff": -1
+  },
+  {
+   "place": "Kangar (PLS01)",
+   "date": "2026-12-21",
+   "prayer": "Maghrib",
+   "theirs": "19:10",
+   "ours": "19:11",
+   "diff": 1
+  },
+  {
+   "place": "George Town (PNG01)",
+   "date": "2026-12-21",
+   "prayer": "Asr",
+   "theirs": "16:41",
+   "ours": "16:40",
    "diff": -1
   },
   {
    "place": "Temengor (PRK04)",
-   "date": "2026-12-15",
+   "date": "2026-12-21",
    "prayer": "Asr",
-   "theirs": "16:34",
-   "ours": "16:33",
+   "theirs": "16:37",
+   "ours": "16:36",
    "diff": -1
   },
   {
    "place": "Bukit Larut (PRK07)",
-   "date": "2026-12-15",
+   "date": "2026-12-21",
    "prayer": "Asr",
-   "theirs": "16:36",
-   "ours": "16:35",
+   "theirs": "16:39",
+   "ours": "16:38",
    "diff": -1
   },
   {
    "place": "Beluran (SBH02)",
-   "date": "2026-12-15",
+   "date": "2026-12-21",
    "prayer": "Sunrise",
-   "theirs": "06:13",
-   "ours": "06:12",
+   "theirs": "06:16",
+   "ours": "06:15",
    "diff": -1
   },
   {
-   "place": "Tawau (SBH04)",
-   "date": "2026-12-15",
-   "prayer": "Maghrib",
-   "theirs": "18:01",
-   "ours": "18:02",
+   "place": "Kudat (SBH05)",
+   "date": "2026-12-21",
+   "prayer": "Asr",
+   "theirs": "15:32",
+   "ours": "15:33",
    "diff": 1
   },
   {
-   "place": "Keningau (SBH08)",
-   "date": "2026-12-15",
-   "prayer": "Fajr",
-   "theirs": "05:02",
-   "ours": "05:01",
-   "diff": -1
+   "place": "Kota Kinabalu (SBH07)",
+   "date": "2026-12-21",
+   "prayer": "Maghrib",
+   "theirs": "18:08",
+   "ours": "18:09",
+   "diff": 1
   },
   {
-   "place": "Keningau (SBH08)",
-   "date": "2026-12-15",
-   "prayer": "Asr",
-   "theirs": "15:33",
-   "ours": "15:34",
+   "place": "Miri (SWK02)",
+   "date": "2026-12-21",
+   "prayer": "Maghrib",
+   "theirs": "18:20",
+   "ours": "18:21",
    "diff": 1
   },
   {
    "place": "Bintulu (SWK03)",
-   "date": "2026-12-15",
+   "date": "2026-12-21",
    "prayer": "Isha",
-   "theirs": "19:37",
-   "ours": "19:38",
-   "diff": 1
-  },
-  {
-   "place": "Sibu (SWK04)",
-   "date": "2026-12-15",
-   "prayer": "Maghrib",
-   "theirs": "18:27",
-   "ours": "18:28",
+   "theirs": "19:40",
+   "ours": "19:41",
    "diff": 1
   },
   {
    "place": "Sri Aman (SWK06)",
-   "date": "2026-12-15",
+   "date": "2026-12-21",
+   "prayer": "Maghrib",
+   "theirs": "18:34",
+   "ours": "18:35",
+   "diff": 1
+  },
+  {
+   "place": "Sri Aman (SWK06)",
+   "date": "2026-12-21",
    "prayer": "Isha",
-   "theirs": "19:46",
-   "ours": "19:47",
+   "theirs": "19:49",
+   "ours": "19:50",
    "diff": 1
   },
   {
    "place": "Serian (SWK07)",
-   "date": "2026-12-15",
+   "date": "2026-12-21",
    "prayer": "Asr",
-   "theirs": "15:58",
-   "ours": "15:59",
+   "theirs": "16:01",
+   "ours": "16:02",
    "diff": 1
   },
   {
    "place": "Jerteh (TRG02)",
-   "date": "2026-12-15",
+   "date": "2026-12-21",
+   "prayer": "Sunrise",
+   "theirs": "07:14",
+   "ours": "07:13",
+   "diff": -1
+  },
+  {
+   "place": "Alor Setar (KDH01)",
+   "date": "2026-12-22",
+   "prayer": "Sunrise",
+   "theirs": "07:23",
+   "ours": "07:22",
+   "diff": -1
+  },
+  {
+   "place": "Alor Setar (KDH01)",
+   "date": "2026-12-22",
+   "prayer": "Dhuhr",
+   "theirs": "13:20",
+   "ours": "13:19",
+   "diff": -1
+  },
+  {
+   "place": "Alor Setar (KDH01)",
+   "date": "2026-12-22",
+   "prayer": "Asr",
+   "theirs": "16:41",
+   "ours": "16:40",
+   "diff": -1
+  },
+  {
+   "place": "Sungai Petani (KDH02)",
+   "date": "2026-12-22",
+   "prayer": "Dhuhr",
+   "theirs": "13:19",
+   "ours": "13:18",
+   "diff": -1
+  },
+  {
+   "place": "Sungai Petani (KDH02)",
+   "date": "2026-12-22",
+   "prayer": "Asr",
+   "theirs": "16:41",
+   "ours": "16:40",
+   "diff": -1
+  },
+  {
+   "place": "Kuala Nerang (KDH03)",
+   "date": "2026-12-22",
+   "prayer": "Dhuhr",
+   "theirs": "13:19",
+   "ours": "13:18",
+   "diff": -1
+  },
+  {
+   "place": "Kuala Nerang (KDH03)",
+   "date": "2026-12-22",
+   "prayer": "Asr",
+   "theirs": "16:40",
+   "ours": "16:39",
+   "diff": -1
+  },
+  {
+   "place": "Baling (KDH04)",
+   "date": "2026-12-22",
+   "prayer": "Sunrise",
+   "theirs": "07:21",
+   "ours": "07:20",
+   "diff": -1
+  },
+  {
+   "place": "Baling (KDH04)",
+   "date": "2026-12-22",
+   "prayer": "Dhuhr",
+   "theirs": "13:18",
+   "ours": "13:17",
+   "diff": -1
+  },
+  {
+   "place": "Baling (KDH04)",
+   "date": "2026-12-22",
+   "prayer": "Asr",
+   "theirs": "16:40",
+   "ours": "16:39",
+   "diff": -1
+  },
+  {
+   "place": "Kulim (KDH05)",
+   "date": "2026-12-22",
+   "prayer": "Fajr",
+   "theirs": "06:08",
+   "ours": "06:09",
+   "diff": 1
+  },
+  {
+   "place": "Kulim (KDH05)",
+   "date": "2026-12-22",
+   "prayer": "Sunrise",
+   "theirs": "07:21",
+   "ours": "07:20",
+   "diff": -1
+  },
+  {
+   "place": "Kulim (KDH05)",
+   "date": "2026-12-22",
+   "prayer": "Dhuhr",
+   "theirs": "13:19",
+   "ours": "13:18",
+   "diff": -1
+  },
+  {
+   "place": "Kulim (KDH05)",
+   "date": "2026-12-22",
+   "prayer": "Asr",
+   "theirs": "16:41",
+   "ours": "16:40",
+   "diff": -1
+  },
+  {
+   "place": "Langkawi (KDH06)",
+   "date": "2026-12-22",
+   "prayer": "Dhuhr",
+   "theirs": "13:22",
+   "ours": "13:21",
+   "diff": -1
+  },
+  {
+   "place": "Langkawi (KDH06)",
+   "date": "2026-12-22",
+   "prayer": "Asr",
+   "theirs": "16:43",
+   "ours": "16:42",
+   "diff": -1
+  },
+  {
+   "place": "Gunung Jerai (KDH07)",
+   "date": "2026-12-22",
+   "prayer": "Sunrise",
+   "theirs": "07:19",
+   "ours": "07:18",
+   "diff": -1
+  },
+  {
+   "place": "Gunung Jerai (KDH07)",
+   "date": "2026-12-22",
+   "prayer": "Dhuhr",
+   "theirs": "13:19",
+   "ours": "13:18",
+   "diff": -1
+  },
+  {
+   "place": "Gunung Jerai (KDH07)",
+   "date": "2026-12-22",
+   "prayer": "Asr",
+   "theirs": "16:41",
+   "ours": "16:40",
+   "diff": -1
+  },
+  {
+   "place": "Melaka (MLK01)",
+   "date": "2026-12-22",
    "prayer": "Sunrise",
    "theirs": "07:11",
    "ours": "07:10",
    "diff": -1
   },
   {
-   "place": "Alor Setar (KDH01)",
-   "date": "2026-12-16",
+   "place": "Melaka (MLK01)",
+   "date": "2026-12-22",
+   "prayer": "Isha",
+   "theirs": "20:25",
+   "ours": "20:26",
+   "diff": 1
+  },
+  {
+   "place": "Kangar (PLS01)",
+   "date": "2026-12-22",
+   "prayer": "Fajr",
+   "theirs": "06:10",
+   "ours": "06:11",
+   "diff": 1
+  },
+  {
+   "place": "Tapah (PRK01)",
+   "date": "2026-12-22",
+   "prayer": "Asr",
+   "theirs": "16:39",
+   "ours": "16:38",
+   "diff": -1
+  },
+  {
+   "place": "Ipoh (PRK02)",
+   "date": "2026-12-22",
+   "prayer": "Asr",
+   "theirs": "16:40",
+   "ours": "16:39",
+   "diff": -1
+  },
+  {
+   "place": "Gerik (PRK03)",
+   "date": "2026-12-22",
+   "prayer": "Asr",
+   "theirs": "16:39",
+   "ours": "16:38",
+   "diff": -1
+  },
+  {
+   "place": "Teluk Intan (PRK05)",
+   "date": "2026-12-22",
+   "prayer": "Asr",
+   "theirs": "16:41",
+   "ours": "16:40",
+   "diff": -1
+  },
+  {
+   "place": "Taiping (PRK06)",
+   "date": "2026-12-22",
+   "prayer": "Asr",
+   "theirs": "16:41",
+   "ours": "16:40",
+   "diff": -1
+  },
+  {
+   "place": "Kota Kinabalu (SBH07)",
+   "date": "2026-12-22",
    "prayer": "Sunrise",
-   "theirs": "07:20",
-   "ours": "07:19",
+   "theirs": "06:21",
+   "ours": "06:20",
    "diff": -1
   },
   {
-   "place": "Alor Setar (KDH01)",
-   "date": "2026-12-16",
-   "prayer": "Dhuhr",
-   "theirs": "13:17",
-   "ours": "13:16",
-   "diff": -1
-  },
-  {
-   "place": "Alor Setar (KDH01)",
-   "date": "2026-12-16",
+   "place": "Kota Kinabalu (SBH07)",
+   "date": "2026-12-22",
    "prayer": "Asr",
-   "theirs": "16:38",
-   "ours": "16:37",
+   "theirs": "15:37",
+   "ours": "15:38",
+   "diff": 1
+  },
+  {
+   "place": "Beaufort (SBH09)",
+   "date": "2026-12-22",
+   "prayer": "Isha",
+   "theirs": "19:26",
+   "ours": "19:27",
+   "diff": 1
+  },
+  {
+   "place": "Klang (SGR03)",
+   "date": "2026-12-22",
+   "prayer": "Sunrise",
+   "theirs": "07:13",
+   "ours": "07:12",
    "diff": -1
   },
   {
-   "place": "Sungai Petani (KDH02)",
-   "date": "2026-12-16",
+   "place": "Bintulu (SWK03)",
+   "date": "2026-12-22",
    "prayer": "Dhuhr",
-   "theirs": "13:16",
-   "ours": "13:15",
+   "theirs": "12:29",
+   "ours": "12:28",
    "diff": -1
   },
   {
-   "place": "Sungai Petani (KDH02)",
-   "date": "2026-12-16",
-   "prayer": "Asr",
-   "theirs": "16:38",
-   "ours": "16:37",
-   "diff": -1
-  },
-  {
-   "place": "Sungai Petani (KDH02)",
-   "date": "2026-12-16",
+   "place": "Jerteh (TRG02)",
+   "date": "2026-12-22",
    "prayer": "Maghrib",
-   "theirs": "19:10",
+   "theirs": "19:03",
+   "ours": "19:04",
+   "diff": 1
+  },
+  {
+   "place": "Jerteh (TRG02)",
+   "date": "2026-12-22",
+   "prayer": "Isha",
+   "theirs": "20:18",
+   "ours": "20:19",
+   "diff": 1
+  },
+  {
+   "place": "Kulim (KDH05)",
+   "date": "2026-12-23",
+   "prayer": "Fajr",
+   "theirs": "06:08",
+   "ours": "06:09",
+   "diff": 1
+  },
+  {
+   "place": "Kota Bharu (KTN01)",
+   "date": "2026-12-23",
+   "prayer": "Isha",
+   "theirs": "20:15",
+   "ours": "20:16",
+   "diff": 1
+  },
+  {
+   "place": "Gua Musang (KTN02)",
+   "date": "2026-12-23",
+   "prayer": "Maghrib",
+   "theirs": "19:08",
    "ours": "19:09",
+   "diff": 1
+  },
+  {
+   "place": "Tampin (NGS01)",
+   "date": "2026-12-23",
+   "prayer": "Asr",
+   "theirs": "16:36",
+   "ours": "16:35",
    "diff": -1
   },
   {
-   "place": "Kuala Nerang (KDH03)",
-   "date": "2026-12-16",
+   "place": "Seremban (NGS03)",
+   "date": "2026-12-23",
+   "prayer": "Asr",
+   "theirs": "16:38",
+   "ours": "16:37",
+   "diff": -1
+  },
+  {
+   "place": "Kangar (PLS01)",
+   "date": "2026-12-23",
    "prayer": "Sunrise",
-   "theirs": "07:18",
-   "ours": "07:17",
+   "theirs": "07:26",
+   "ours": "07:25",
    "diff": -1
   },
   {
-   "place": "Kuala Nerang (KDH03)",
-   "date": "2026-12-16",
-   "prayer": "Dhuhr",
-   "theirs": "13:16",
-   "ours": "13:15",
-   "diff": -1
+   "place": "Kangar (PLS01)",
+   "date": "2026-12-23",
+   "prayer": "Maghrib",
+   "theirs": "19:11",
+   "ours": "19:12",
+   "diff": 1
   }
  ]
 }
